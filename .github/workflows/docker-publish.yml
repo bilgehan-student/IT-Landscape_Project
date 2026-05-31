@@ -27,4 +27,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/bilgehan-student/getting-started-app:latest
+          tags: ghcr.io/bilgehan-student/it-landscape_project:latest
